@@ -1,0 +1,89 @@
+site:
+  name: Администрация ROTR
+  url: https://admin-rotr.github.io
+
+media:
+  input: images
+  output: /images
+  path: images
+
+content:
+  - name: home
+    label: Главная страница
+    path: README.md
+    format: md
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: body
+        label: Содержимое
+        type: markdown
+
+  - name: info
+    label: Основная информация
+    description: Тикеты, нормы, поощрения, правила администрации
+    type: collection
+    path: info
+    format: md
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: body
+        label: Содержимое
+        type: markdown
+
+  - name: rules
+    label: Правила и гайды
+    description: Отрыгровки RP, вайтлист, гайды
+    type: collection
+    path: rules
+    format: md
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: body
+        label: Содержимое
+        type: markdown
+
+  - name: terms
+    label: Термины и команды
+    description: ULX-команды, RP-термины, таблица наказаний
+    type: collection
+    path: terms
+    format: md
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: body
+        label: Содержимое
+        type: markdown
+
+  - name: logs
+    label: Логи
+    description: Описание лог-каналов
+    type: collection
+    path: logs
+    format: md
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: body
+        label: Содержимое
+        type: markdown
+
+  - name: links
+    label: Ссылки
+    path: links.md
+    format: md
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: body
+        label: Содержимое
+        type: markdown
