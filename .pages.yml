@@ -10,80 +10,48 @@ media:
 content:
   - name: home
     label: Главная страница
+    type: file
     path: README.md
-    format: md
     fields:
-      - name: title
-        label: Заголовок
-        type: string
       - name: body
-        label: Содержимое
-        type: markdown
+        type: rich-text
 
   - name: info
     label: Основная информация
-    description: Тикеты, нормы, поощрения, правила администрации
     type: collection
     path: info
-    format: md
     fields:
-      - name: title
-        label: Заголовок
-        type: string
       - name: body
-        label: Содержимое
-        type: markdown
+        type: rich-text
 
   - name: rules
     label: Правила и гайды
-    description: Отрыгровки RP, вайтлист, гайды
     type: collection
     path: rules
-    format: md
     fields:
-      - name: title
-        label: Заголовок
-        type: string
       - name: body
-        label: Содержимое
-        type: markdown
+        type: rich-text
 
   - name: terms
-    label: Термины и команды
-    description: ULX-команды, RP-термины, таблица наказаний
+    label: Термины, наказания и команды
     type: collection
     path: terms
-    format: md
     fields:
-      - name: title
-        label: Заголовок
-        type: string
       - name: body
-        label: Содержимое
-        type: markdown
+        type: rich-text
 
   - name: logs
     label: Логи
-    description: Описание лог-каналов
     type: collection
     path: logs
-    format: md
     fields:
-      - name: title
-        label: Заголовок
-        type: string
       - name: body
-        label: Содержимое
-        type: markdown
+        type: rich-text
 
   - name: links
     label: Ссылки
+    type: file
     path: links.md
-    format: md
     fields:
-      - name: title
-        label: Заголовок
-        type: string
       - name: body
-        label: Содержимое
-        type: markdown
+        type: rich-text
