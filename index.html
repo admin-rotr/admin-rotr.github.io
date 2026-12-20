@@ -117,16 +117,19 @@
   <div id="app">Загрузка...</div>
   <script>
     window.$docsify = {
-      name: 'Администрация ROTR',
-      loadSidebar: true,
-      subMaxLevel: 3,
-      auto2top: true,
-      search: {
-        placeholder: 'Поиск по базе знаний...',
-        noData: 'Ничего не найдено',
-        depth: 3
-      }
-    }
+  name: 'Администрация ROTR',
+  homepage: 'README.md',
+  loadNavbar: true,
+  loadSidebar: false,
+  subMaxLevel: 3,
+  auto2top: true,
+  search: {
+    placeholder: 'Поиск по базе знаний...',
+    noData: 'Ничего не найдено',
+    depth: 3
+  },
+  externalLinkTarget: '_blank'
+}
   </script>
   <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
   <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
